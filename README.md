@@ -1,24 +1,26 @@
 <div align="center">
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Caio%20Felipe&fontSize=52&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20Automation%20%26%20Agents&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
+  <!-- Header Banner (SVG Nativo Hospedado no Repositório - Sem Quebras) -->
+  <img src="./assets/header.svg" width="100%" alt="Caio Felipe Banner" />
+
+  <br/><br/>
 
   <!-- Typing Effect Subtitle -->
   <a href="https://github.com/CaioFelipe">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Desenvolvedor+de+Software;Foco+em+Automa%C3%A7%C3%A3o%2C+CLI+%26+Agentes+de+IA;Graduando+em+Computa%C3%A7%C3%A3o+na+UNEMAT;Construindo+ferramentas+modernas+e+eficientes" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Desenvolvedor+de+Software;Foco+em+Automa%C3%A7%C3%A3o%2C+CLI+%26+Agentes+de+IA;Graduando+em+Sistemas+de+Informa%C3%A7%C3%A3o+na+UNEMAT;Criando+solu%C3%A7%C3%B5es+modernas+e+eficientes" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
   <!-- Social Badges -->
+  <a href="https://www.linkedin.com/in/caiofelipegl" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-caiofelipegl-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:caiofelipegl@gmail.com">
+    <img src="https://img.shields.io/badge/Email-caiofelipegl%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
   <a href="https://github.com/CaioFelipe">
     <img src="https://img.shields.io/badge/GitHub-CaioFelipe-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:contato@caiofelipe.dev">
-    <img src="https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/caio-felipe-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 
 </div>
@@ -27,12 +29,12 @@
 
 ### 👨‍💻 Sobre Mim
 
-Olá! Sou o **Caio Felipe**, entusiasta de tecnologia, arquitetura de software e inteligência artificial. Atualmente estou cursando **Ciência da Computação / Computação na UNEMAT**, desenvolvendo soluções práticas que unem programação sólida, automação de fluxos e engenharia de agentes inteligentes.
+Olá! Sou o **Caio Felipe**, desenvolvedor com paixão por arquitetura de software, automação de fluxos e inteligência artificial aplicada. Atualmente estou cursando **Sistemas de Informação na UNEMAT**, construindo ferramentas práticas voltadas à produtividade de desenvolvedores e pipelines autônomos.
 
-- 🔭 **Em desenvolvimento:** Criando ferramentas de produtividade para desenvolvedores, automações CLI e integrações multi-provider de IA.
-- 🧠 **Áreas de interesse:** Inteligência Artificial Aplicada, Agentes Autônomos, Engenharia Backend, Automação de Infraestrutura e Sistemas Web.
-- 💡 **Filosofia:** Automatizar tarefas repetitivas, otimizar performance e escrever código limpo e sustentável.
-- ⚡ **Curiosidade:** Gosto de orquestrar modelos de linguagem (Claude, Gemini, etc.) trabalhando em conjunto com terminais headless e subagentes locais.
+- 🎓 **Formação:** Graduando em **Sistemas de Informação** — Universidade do Estado de Mato Grosso (**UNEMAT**).
+- 🔭 **Projetos Atuais:** Ferramentas de automação CLI, orquestração multi-contas de IA e integração de agentes autônomos com ambientes headless.
+- 🧠 **Áreas de Foco:** Engenharia de Agentes Autônomos, Integração de LLMs (Claude, Gemini, etc.), Desenvolvimento Backend e Automação de Infraestrutura.
+- 💡 **Abordagem:** Resolver problemas reais com código limpo, arquitetura modular e eliminação de tarefas manuais redundantes.
 
 ---
 
@@ -55,7 +57,7 @@ Olá! Sou o **Caio Felipe**, entusiasta de tecnologia, arquitetura de software e
   <img src="https://img.shields.io/badge/CLI_Orchestration-10B981?style=for-the-badge&logo=gnubash&logoColor=white" alt="CLI Orchestration" />
 </p>
 
-#### **Ferramentas, Bancos & Ambiente**
+#### **Ferramentas & Ambiente**
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -71,10 +73,10 @@ Olá! Sou o **Caio Felipe**, entusiasta de tecnologia, arquitetura de software e
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
-| 🔄 [**antigravity-account-hotswap**](https://github.com/CaioFelipe/antigravity-account-hotswap) | Sistema autônomo de multi-contas e gestão resiliente de cotas de APIs de IA com detecção automática de limites. | `Python` `CLI` `Automation` |
-| 🤖 [**claude-cli-orquestrator**](https://github.com/CaioFelipe/claude-cli-orquestrator) | Orquestrador híbrido inteligente que conecta Claude Code ao Antigravity CLI como subagente local. | `AI Agents` `Shell` `LLMs` |
-| 🕹️ [**DW-Catalogo-Jogos-AJAX**](https://github.com/CaioFelipe/DW-Catalogo-Jogos-AJAX) | Catálogo interativo de jogos utilizando requisições assíncronas AJAX, Bootstrap 5 e UI responsiva. | `JavaScript` `Bootstrap` `HTML/CSS` |
-| 🛒 [**E-commerce POO**](https://github.com/CaioFelipe/E-commerce-SCEE-POO-UNEMAT) | Plataforma de comércio eletrônico modelada com princípios sólidos de Programação Orientada a Objetos. | `Python` `POO` `Web` |
+| 🔄 [**antigravity-account-hotswap**](https://github.com/CaioFelipe/antigravity-account-hotswap) | Sistema autônomo de multi-contas e gestão resiliente de cotas de APIs de IA com auto-detecção de limites em tempo real. | `Python` `CLI` `Automation` |
+| 🤖 [**claude-cli-orquestrator**](https://github.com/CaioFelipe/claude-cli-orquestrator) | Orquestrador híbrido inteligente que conecta Claude Code ao Antigravity CLI como subagente autônomo local. | `AI Agents` `Shell` `LLMs` |
+| 🕹️ [**DW-Catalogo-Jogos-AJAX**](https://github.com/CaioFelipe/DW-Catalogo-Jogos-AJAX) | Catálogo interativo de jogos utilizando requisições assíncronas AJAX, Bootstrap 5 e UI moderna responsiva. | `JavaScript` `Bootstrap` `HTML/CSS` |
+| 🛒 [**E-commerce POO**](https://github.com/CaioFelipe/E-commerce-SCEE-POO-UNEMAT) | Plataforma de comércio eletrônico modelada com princípios de Programação Orientada a Objetos e boas práticas. | `Python` `POO` `Web` |
 
 ---
 
@@ -93,5 +95,5 @@ Olá! Sou o **Caio Felipe**, entusiasta de tecnologia, arquitetura de software e
 
 <div align="center">
   <p><i>"A melhor maneira de prever o futuro é construí-lo através do código."</i></p>
-  <p>⭐ Fique à vontade para explorar meus repositórios e projetos!</p>
+  <p>⭐ Fique à vontade para explorar meus repositórios e se conectar comigo!</p>
 </div>
