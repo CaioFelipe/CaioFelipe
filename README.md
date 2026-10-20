@@ -13,11 +13,11 @@
   <br/><br/>
 
   <!-- Social & Link Badges -->
+  <a href="https://cfglautomation.org" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio_Interativo-cfglautomation.org-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio Interativo" />
+  </a>
   <a href="https://www.linkedin.com/in/caiofelipegl" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-caiofelipegl-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://cfglautomation.org" target="_blank">
-    <img src="https://img.shields.io/badge/Website-cfglautomation.org-0ea5e9?style=for-the-badge&logo=firefox&logoColor=white" alt="Website" />
   </a>
   <a href="mailto:caiofelipegl@gmail.com">
     <img src="https://img.shields.io/badge/Email-caiofelipegl%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -34,6 +34,7 @@
 
 Olá! Sou o **Caio Felipe**, desenvolvedor de software focado em engenharia de sistemas, inteligência artificial aplicada e automação de fluxos críticos. Atualmente curso **Sistemas de Informação na UNEMAT** e sou criador de arquiteturas e plataformas SaaS ativas em produção.
 
+- 🌐 **Portfólio Interativo:** Conheça minha trajetória, demonstrações e projetos em [cfglautomation.org](https://cfglautomation.org).
 - 🎓 **Formação:** Graduando em **Sistemas de Informação** — Universidade do Estado de Mato Grosso (**UNEMAT**).
 - 🚀 **Em Produção:** Fundador e engenheiro responsável por plataformas SaaS de IA conversacional e infraestrutura de mensageria de alta disponibilidade.
 - 🧠 **Especialidades:** Agentes Autônomos de IA, Orquestração CLI, Integração de LLMs, Microsserviços e Arquiteturas com Tolerância a Falhas.
