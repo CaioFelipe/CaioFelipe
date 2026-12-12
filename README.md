@@ -34,7 +34,7 @@
 
 Olá! Sou o **Caio Felipe**, desenvolvedor de software focado em engenharia de sistemas, inteligência artificial aplicada e automação de fluxos críticos. Atualmente curso **Sistemas de Informação na UNEMAT** e sou criador de arquiteturas e plataformas SaaS ativas em produção.
 
-- 🌐 **Portfólio Interativo:** Conheça minha trajetória, demonstrações e projetos em [cfglautomation.org](https://cfglautomation.org).
+- 🌐 **Portfólio Interativo:** Conheça minha trajetória, demonstrações e projetos em [cfglautomation.com](https://cfglautomation.com).
 - 🎓 **Formação:** Graduando em **Sistemas de Informação** — Universidade do Estado de Mato Grosso (**UNEMAT**).
 - 🚀 **Em Produção:** Fundador e engenheiro responsável por plataformas SaaS de IA conversacional e infraestrutura de mensageria de alta disponibilidade.
 - 🧠 **Especialidades:** Agentes Autônomos de IA, Orquestração CLI, Integração de LLMs, Microsserviços e Arquiteturas com Tolerância a Falhas.
@@ -51,7 +51,7 @@ Soluções comerciais completas, desenhadas e implementadas para ambientes reais
 | Produto & Plataforma | Descrição & Proposta de Valor | Tecnologias & Engenharia |
 | :--- | :--- | :--- |
 | <a href="https://wasumobot.com" target="_blank"><b>Wasumo</b></a><br/><sub>`wasumobot.com`</sub><br/><br/>![Status](https://img.shields.io/badge/Status-Live_in_Production-22c55e?style=flat-square) | **Inteligência para Comunidades WhatsApp**<br/>Transforma conversas dispersas de grupos do WhatsApp em conhecimento estruturado: resumos diários inteligentes em texto, podcasts gerados por IA, respostas por busca semântica e moderação automática de conteúdos. | `AI Agents` `LLM Pipelines` `Audio Synthesis` `WhatsApp API` `Fullstack Web` |
-| <a href="https://nexus.cfglautomation.org" target="_blank"><b>Nexus Gateway</b></a><br/><sub>`nexus.cfglautomation.org`</sub><br/><br/>![Status](https://img.shields.io/badge/Status-Live_in_Production-22c55e?style=flat-square) | **API de WhatsApp de Alta Disponibilidade**<br/>Microsserviço de mensageria empresarial projetado para failover contínuo. Conta com dois motores de conexão simultâneos no mesmo número com troca automática em 120ms, proxy residencial dedicado por DDI e controle de cadência anti-ban. | `Multi-Provider Messaging` `Failover Engine` `High-Availability` `Microservices` `Proxy Routing` |
+| <a href="https://nexus.cfglautomation.com" target="_blank"><b>Nexus Gateway</b></a><br/><sub>`nexus.cfglautomation.org`</sub><br/><br/>![Status](https://img.shields.io/badge/Status-Live_in_Production-22c55e?style=flat-square) | **API de WhatsApp de Alta Disponibilidade**<br/>Microsserviço de mensageria empresarial projetado para failover contínuo. Conta com dois motores de conexão simultâneos no mesmo número com troca automática em 120ms, proxy residencial dedicado por DDI e controle de cadência anti-ban. | `Multi-Provider Messaging` `Failover Engine` `High-Availability` `Microservices` `Proxy Routing` |
 
 </div>
 
