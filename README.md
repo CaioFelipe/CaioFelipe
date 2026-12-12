@@ -13,8 +13,8 @@
   <br/><br/>
 
   <!-- Social & Link Badges -->
-  <a href="https://cfglautomation.org" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio_Interativo-cfglautomation.org-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio Interativo" />
+  <a href="https://cfglautomation.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio_Interativo-cfglautomation.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio Interativo" />
   </a>
   <a href="https://www.linkedin.com/in/caiofelipegl" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-caiofelipegl-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
